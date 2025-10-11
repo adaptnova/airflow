@@ -2,7 +2,9 @@
   "name": "{{PROJECT_NAME}}",
   "private": true,
   "version": "0.0.0",
-  "engines": { "node": ">=22" },
+  "engines": {
+    "node": ">=22"
+  },
   "type": "module",
   "main": "./dist/main.js",
   "module": "./dist/main.js",
@@ -17,10 +19,10 @@
     "dist"
   ],
   "scripts": {
-    "dev": "vite --port 5173 --strictPort",
-    "build": "vite build",
-    "build:types": "tsc --p tsconfig.lib.json",
-    "build:lib": "vite build",
+    "dev": "node init && vite --port 5173 --strictPort",
+    "build": "node init && vite build",
+    "build:types": "node init && tsc --p tsconfig.lib.json",
+    "build:lib": "node init && vite build",
     "lint": "eslint --quiet && tsc --p tsconfig.app.json",
     "lint:fix": "eslint --fix && tsc --p tsconfig.app.json",
     "format": "pnpm prettier --write .",

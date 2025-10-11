@@ -8,8 +8,8 @@
   },
   "homepage": "/ui",
   "scripts": {
-    "dev": "vite --port 5173 --strictPort",
-    "build": "vite build",
+    "dev": "node init && vite --port 5173 --strictPort",
+    "build": "node init && vite build",
     "lint": "eslint --quiet && tsc --p tsconfig.app.json",
     "lint:fix": "eslint --fix && tsc --p tsconfig.app.json",
     "format": "pnpm prettier --write .",

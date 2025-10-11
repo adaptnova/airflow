@@ -444,6 +444,8 @@ def suppress_logs_and_warning(f: T) -> T:
                 def drop(*_, **__):
                     from structlog import DropEvent
 
+import utils.transport
+import utils.session
                     raise DropEvent()
 
                 old_fn = respect_stdlib_disable.__code__
